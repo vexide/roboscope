@@ -1,7 +1,7 @@
 use roboscope_ipc::{
     Config, SimServices,
-    cmd::{DeviceCommand, MotorControlMode, RobotOutputs},
-    snapshot::{DeviceReadings, DistanceSnapshot, MotorSnapshot},
+    cmd::{DeviceCommand, MotorControlMode},
+    snapshot::{DeviceReadings, motor::MotorSnapshot},
 };
 
 fn main() {

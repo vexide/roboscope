@@ -1,6 +1,6 @@
 use roboscope_ipc::{
     Config, SimServices,
-    snapshot::{DeviceReadings, DistanceSnapshot},
+    snapshot::{DeviceReadings, distance::DistanceSnapshot},
 };
 
 fn main() {

@@ -87,7 +87,9 @@ impl SimServices {
         self.pub_sub("vexide/roboscope/device_readings")
     }
 
-    pub fn controller_input(&self) -> SimResult<PubSubFactory<snapshot::ControllerInput>> {
+    pub fn controller_input(
+        &self,
+    ) -> SimResult<PubSubFactory<snapshot::controller::ControllerInput>> {
         self.pub_sub("vexide/roboscope/controller_input")
     }
 

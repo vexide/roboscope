@@ -56,7 +56,10 @@ use parking_lot::Mutex;
 use roboscope_ipc::{
     Publisher, SMART_DEVICES_COUNT, Sample, SimServices, Subscriber,
     cmd::{DeviceCommand, RobotOutputs},
-    snapshot::{DeviceReadings, DeviceSnapshot, DistanceSnapshot, GenericSnapshot, MotorSnapshot},
+    snapshot::{
+        DeviceReadings, DeviceSnapshot, GenericSnapshot, distance::DistanceSnapshot,
+        motor::MotorSnapshot,
+    },
 };
 use static_assertions::const_assert_ne;
 use tracing::{info, trace};

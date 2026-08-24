@@ -4,7 +4,7 @@ use anyhow::Result;
 use parking_lot::Mutex;
 use roboscope_ipc::{
     Sample, SimServices, Subscriber,
-    snapshot::{ControllerConnection, ControllerInput, ControllerState},
+    snapshot::controller::{ControllerConnection, ControllerInput, ControllerState},
 };
 use tracing::warn;
 pub use vex_sdk::{V5_ControllerId, V5_ControllerIndex, V5_ControllerStatus};

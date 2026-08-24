@@ -7,7 +7,7 @@ use gilrs::{GamepadId, Gilrs};
 use iceoryx2::port::update_connections::UpdateConnections;
 use roboscope_ipc::{
     Publisher, SimServices,
-    snapshot::{ControllerConnection, ControllerInput, ControllerState},
+    snapshot::controller::{ControllerConnection, ControllerInput, ControllerState},
 };
 use winit::{
     event::KeyEvent,

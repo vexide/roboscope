@@ -29,7 +29,10 @@ use core::ffi::c_double;
 
 use roboscope_ipc::{
     cmd::{DeviceCommand, MotorBrakeMode, MotorCommand, MotorControlMode, MotorGearset},
-    snapshot::{DeviceSnapshot, MOTOR_TICKS_PER_ROTATION, MotorFaults, MotorSnapshot, MotorStatus},
+    snapshot::{
+        DeviceSnapshot,
+        motor::{MOTOR_TICKS_PER_ROTATION, MotorFaults, MotorSnapshot, MotorStatus},
+    },
 };
 use tracing::warn;
 pub use vex_sdk::{
