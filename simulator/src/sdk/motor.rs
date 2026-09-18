@@ -28,7 +28,10 @@
 use core::ffi::c_double;
 
 use roboscope_ipc::{
-    cmd::{DeviceCommand, MotorBrakeMode, MotorCommand, MotorControlMode, MotorGearset},
+    cmd::{
+        DeviceCommand,
+        motor::{MotorBrakeMode, MotorCommand, MotorControlMode, MotorGearset},
+    },
     snapshot::{
         DeviceSnapshot,
         motor::{MOTOR_TICKS_PER_ROTATION, MotorFaults, MotorSnapshot, MotorStatus},

@@ -1,6 +1,7 @@
 use roboscope_ipc::{
     Config, SimServices,
-    cmd::{DeviceCommand, MotorControlMode},
+    cmd::DeviceCommand,
+    cmd::motor::MotorControlMode,
     snapshot::{DeviceReadings, motor::MotorSnapshot},
 };
 
